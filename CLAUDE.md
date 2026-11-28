@@ -111,8 +111,8 @@ Changes to workflow inputs or branch naming must be coordinated across both repo
 ## GitHub Actions
 
 All actions should use Node.js 24 compatible versions:
-- `actions/checkout@v6`
-- `actions/setup-python@v6`
+- `actions/checkout@v7`
+- `actions/setup-python@v7`
 - `aws-actions/configure-aws-credentials@v6`
 - `hashicorp/setup-terraform@v4`
 - `dorny/paths-filter@v4`
