@@ -11,9 +11,7 @@ pip install --target "${TARGET}" --quiet \
   --implementation cp \
   --python-version 3.12 \
   --only-binary=:all: \
-  "PyJWT[crypto]>=2.8.0" \
-  "cryptography>=41.0.0" \
-  "pyrage>=1.3.0"
+  -r "${SCRIPT_DIR}/requirements.txt"
 
 echo "Creating lambda-layer.zip..."
 cd "${LAYER_DIR}"
