@@ -4,7 +4,11 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+  # The lambda's requirements are >= floors, so the build already installs the
+  # newest release. increase-if-necessary opens a PR only when a new version
+  # falls outside the range, instead of one per release to raise the floor.
   - package-ecosystem: "pip"
     directory: "/terraform/app/lambda"
     schedule:
       interval: "weekly"
+    versioning-strategy: increase-if-necessary
